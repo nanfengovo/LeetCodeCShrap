@@ -1,0 +1,14 @@
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\bin\Debug\net10.0\1. 两数之和.exe
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\bin\Debug\net10.0\1. 两数之和.deps.json
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\bin\Debug\net10.0\1. 两数之和.runtimeconfig.json
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\bin\Debug\net10.0\1. 两数之和.dll
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\bin\Debug\net10.0\1. 两数之和.pdb
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.AssemblyInfoInputs.cache
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.AssemblyInfo.cs
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.csproj.CoreCompileInputs.cache
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.dll
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\refint\1. 两数之和.dll
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.pdb
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\1. 两数之和.genruntimeconfig.cache
+C:\Users\nanfengqaq\source\repos\LeetCode\1. 两数之和\obj\Debug\net10.0\ref\1. 两数之和.dll
